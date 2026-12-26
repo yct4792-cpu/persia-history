@@ -1,0 +1,163 @@
+<header class="top"><div class="wrap">
+  <div><h1 data-en="A Complete History of Persia">波斯历代全史</h1><p data-en="Elam to today's Iran · dynasties, shahs, leaders, events">从埃兰到今日伊朗 · 王朝、沙阿、领袖、大事一览</p></div>
+  <div class="hbtns">
+    <div id="langs" role="group" aria-label="语言 Language"><button type="button" data-lang="zh">中</button><button type="button" data-lang="bi">中+EN</button><button type="button" data-lang="en">EN</button></div>
+    <button id="themeBtn" type="button" aria-pressed="false">深色</button>
+  </div>
+</div></header>
+<nav class="tabs" aria-label="栏目"><div class="wrap" role="tablist" id="tabs">
+  <button role="tab" data-v="overview" data-en="Overview">总览</button>
+  <button role="tab" data-v="timeline" data-en="Timeline">时间轴</button>
+  <button role="tab" data-v="periods" data-en="Periods">时期</button>
+  <button role="tab" data-v="rulers" data-en="Rulers">君主</button>
+  <button role="tab" data-v="pms" data-en="Leaders">领袖总统</button>
+  <button role="tab" data-v="events" data-en="Events">大事</button>
+  <button role="tab" data-v="stories" data-en="Stories & videos">故事与视频</button>
+  <button role="tab" data-v="graphs" data-en="Family charts">关系图</button>
+  <button role="tab" data-v="map" data-en="Maps">地图</button>
+  <button role="tab" data-v="people" data-en="People">人物</button>
+  <button role="tab" data-v="laws" data-en="Laws">法律</button>
+  <button role="tab" data-v="world" data-en="China & world">同期</button>
+  <button role="tab" data-v="charts" data-en="Charts">图表</button>
+  <button role="tab" data-v="sources" data-en="Sources">资料</button>
+</div></nav>
+<main class="wrap">
+  <section class="view" id="v-overview">
+    <h2 data-en="Persia, all on one line">五千年波斯，一条线串起来</h2>
+    <p class="lead" data-en="Tap any block to open that period with its rulers, events and stories. Colours show the eras; block size roughly reflects length.">点任意一块即可打开该时期的详细介绍、统治者、大事和故事。颜色代表历史阶段，色块大小大致反映时期长短。</p>
+    <div class="ribbon" id="ribbon"></div>
+    <div class="legend" id="legend"></div>
+    <div class="stats" id="stats"></div>
+    <div class="today" id="today"></div>
+    <h3 data-en="Eight eras">八大历史阶段</h3>
+    <div class="groups" id="groups"></div>
+    <h3 data-en="Stories to read">历史故事</h3>
+    <div class="chips" id="ovStories"></div>
+  </section>
+  <section class="view" id="v-timeline">
+    <h2 data-en="Parallel timeline">并立政权时间轴</h2>
+    <p class="lead" data-en="Time runs from top to bottom; states that existed at the same time sit side by side. Early ages are compressed. Striped bars are periods rather than single dynasties. Tap a bar for details; swipe sideways on a phone.">纵向从上到下为时间，同一时期并存的政权并排显示。早期年代按比例压缩。斜纹表示“时期”而非单一王朝。点色条看详情，手机上可左右滑动。</p>
+    <div class="gscroll"><div class="gantt" id="gantt"></div></div>
+  </section>
+  <section class="view" id="v-periods">
+    <h2 data-en="Periods and dynasties">历代时期与王朝</h2>
+    <p class="lead" data-en="Arranged in eight eras. Tap a card to read more.">按八个历史阶段排列，点卡片阅读详情。</p>
+    <div id="perList"></div>
+  </section>
+  <section class="view" id="v-rulers">
+    <h2 data-en="Kings, caliphs, sultans and shahs">历代国王、哈里发、苏丹与沙阿</h2>
+    <p class="lead" data-en="Filter by region or search by name (e.g. Darius, Abbas, 居鲁士). Leaders since 1979 are on the Leaders tab.">可按地区筛选，或搜索中英文名字（例如“居鲁士”“Darius”“阿巴斯”）。1979年以后的领导人见“领袖总统”。</p>
+    <div class="tools">
+      <input id="rq" type="search" placeholder="搜索名字、事迹" data-ph-en="Search names, deeds" aria-label="搜索统治者">
+      <select id="rk" aria-label="地区"></select>
+      <select id="rs" aria-label="排序"><option value="t" data-en="By date">按时间</option><option value="l" data-en="Longest reign">在位最久</option></select>
+    </div>
+    <div class="count" id="rcount"></div>
+    <div id="rulerList"></div>
+  </section>
+  <section class="view" id="v-pms">
+    <h2 data-en="Supreme leaders and presidents since 1979">1979年以来的最高领袖与总统</h2>
+    <p class="lead" data-en="The Supreme Leader holds the highest power; the president heads the government. Each stripe is a presidential term, coloured by camp. Tap a stripe or a name.">最高领袖掌握最高权力，总统主持政府。下面每一段色条代表一位总统的任期，颜色代表派系，点色条或名字看详情。</p>
+    <h3 data-en="Supreme leaders">历任最高领袖</h3>
+    <div id="prList"></div>
+    <h3 data-en="Presidents">历任总统</h3>
+    <div id="pmBand"></div>
+    <div class="chips" id="pparty" style="margin-top:12px"></div>
+    <div class="tools">
+      <input id="pq" type="search" placeholder="搜索总统" data-ph-en="Search presidents" aria-label="搜索总统">
+      <select id="ps" aria-label="排序"><option value="t" data-en="By date">按时间</option><option value="l" data-en="Longest in office">任期最长</option></select>
+    </div>
+    <div class="count" id="pcount"></div>
+    <div id="pmList"></div>
+    <h3 data-en="Table of presidents">总统总表</h3>
+    <div class="scroll"><table id="ptable"><thead><tr><th>#</th><th data-en="Name">姓名</th><th data-en="Camp">派系</th><th data-en="Terms">任期</th><th data-en="Total">总长</th></tr></thead><tbody></tbody></table></div>
+    <h3 data-en="Prime ministers 1906–1989 (main ones)">1906—1989年主要首相</h3>
+    <div class="scroll"><table id="vptable"><thead><tr><th data-en="Name">姓名</th><th data-en="Years">年份</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="view" id="v-events">
+    <h2 data-en="Timeline of major events">历代大事年表</h2>
+    <p class="lead" data-en="Filter by type or era, or search. Tap an event for the full text, a locator map and links.">按年代排列。可按类别、阶段筛选或搜索，点事件看全文、地点小地图与资料链接。</p>
+    <div class="tools">
+      <input id="eq" type="search" placeholder="搜索事件，例如“居鲁士”“革命”" data-ph-en="Search, e.g. Cyrus, Revolution" aria-label="搜索事件">
+      <select id="eg" aria-label="阶段"></select>
+    </div>
+    <div class="chips" id="ecats"></div>
+    <div class="count" id="ecount"></div>
+    <div class="etl" id="evList"></div>
+  </section>
+  <section class="view" id="v-stories">
+    <h2 data-en="Stories of Persia">波斯历史故事</h2>
+    <p class="lead" data-en="Famous episodes and legends told in Chinese and English. Legends are marked. Each story links to its people, pictures and videos.">把著名的历史片段和《列王纪》传说讲出来，中英文对照，传说故事已标明。每个故事都连到相关人物、图片和视频。</p>
+    <div id="storyList"></div>
+    <h3 data-en="Videos">视频</h3>
+    <p class="small" data-en="Video links and titles come from web searches in December 2026; the videos were not watched.">视频链接与标题取自2026年12月的网页搜索，没有逐个播放试看。</p>
+    <div id="videoList"></div>
+  </section>
+  <section class="view" id="v-graphs">
+    <h2 data-en="Family and relationship charts">人物关系图</h2>
+    <p class="lead" data-en="Who was related to whom. Gold boxes are rulers or leaders. Tap anyone to read about them. Swipe sideways on a phone.">用几张图理清亲属与继位关系。金框是君主或领导人，点任何人可阅读详情。手机上可左右滑动。</p>
+    <div class="chips" id="graphPick"></div>
+    <div class="gscroll2" id="graphBox"></div>
+    <div id="graphInfo"></div>
+    <div id="graphRows"></div>
+  </section>
+  <section class="view" id="v-map">
+    <h2 data-en="Maps through the ages">历代地图：古今对照</h2>
+    <p class="lead" data-en="Pick an era. Red dots are old place names (tap for the modern name), blue diamonds are events, grey dots are today's cities. Zoom in and drag to see more names.">选择时代。红点是古地名（点开看今名），蓝色菱形是大事地点，灰点是今日城市。放大后可拖动，能看到更多名称。</p>
+    <div class="chips" id="mapEras"></div>
+    <div class="mtools">
+      <button type="button" id="zIn" aria-label="放大">＋</button><button type="button" id="zOut" aria-label="缩小">－</button><button type="button" id="zReset" style="font-size:14px;padding:0 12px" data-en="Reset">还原</button>
+      <label><input type="checkbox" id="mModern" checked> <span data-en="Today's cities">今日城市</span></label>
+      <label><input type="checkbox" id="mBorder" checked> <span data-en="Today's borders">今日国界</span></label>
+    </div>
+    <div class="mapwrap"><div id="mapBox"></div><div id="mapInfo"></div></div>
+    <h3 data-en="Old and modern place names">古今地名对照表</h3>
+    <div class="scroll"><table id="plTable"><thead><tr><th data-en="Old name">古称</th><th data-en="Today">今名</th><th data-en="Period">时期</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="view" id="v-people">
+    <h2 data-en="Famous people">历史名人</h2>
+    <p class="lead" data-en="Sages, scientists, poets, artists, fighters, reformers and more (rulers and presidents have their own tabs).">哲人、科学家、诗人、艺术家、将领、改革者等（君主与总统另见各自标签）。</p>
+    <div class="chips" id="hcats"></div>
+    <div class="tools"><input id="hq" type="search" placeholder="搜索人物" data-ph-en="Search people" aria-label="搜索人物"></div>
+    <div class="count" id="hcount"></div>
+    <div id="peopleList"></div>
+  </section>
+  <section class="view" id="v-laws">
+    <h2 data-en="Laws and reforms">法律与改革</h2>
+    <p class="lead" data-en="From the decrees of Cyrus to the hijab law of 2024.">从居鲁士诏令到2024年的头巾法。</p>
+    <div class="chips" id="lcats"></div>
+    <div class="tools"><input id="lq" type="search" placeholder="搜索法律" data-ph-en="Search laws" aria-label="搜索法律"></div>
+    <div class="count" id="lcount"></div>
+    <div class="etl" id="lawList"></div>
+  </section>
+  <section class="view" id="v-world">
+    <h2 data-en="Iran, China and the world">同期伊朗、中国与世界</h2>
+    <p class="lead" data-en="Iranian events mixed in date order with what was happening in China and the rest of the world.">把伊朗大事与同时期的中国和世界大事按年份排在一起。</p>
+    <div class="tools"><select id="wg" aria-label="阶段"></select></div>
+    <div id="worldList"></div>
+    <h3 data-en="Each Iranian period and the Chinese dynasties of its time">伊朗各时期对应的中国朝代</h3>
+    <div class="scroll"><table id="cnTable"><thead><tr><th data-en="Iran">伊朗</th><th data-en="Dates">年代</th><th data-en="China at the time">同期中国</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="view" id="v-charts">
+    <h2 data-en="Charts and tables">图表与总表</h2>
+    <p class="lead" data-en="Tap a bar to open the details.">点条形可打开详情。</p>
+    <div class="cols2">
+      <div class="chart"><h3 data-en="Length of each dynasty (years)">各王朝存续年数</h3><div class="bars" id="c1"></div></div>
+      <div class="chart"><h3 data-en="20 longest reigns">在位最久的20位君主</h3><div class="bars" id="c2"></div></div>
+      <div class="chart"><h3 data-en="Presidents by time in office (years)">历任总统任期（年）</h3><div class="bars" id="c3"></div></div>
+      <div class="chart"><h3 data-en="Years of the presidency by camp">各派系担任总统年数</h3><div class="bars" id="c4"></div></div>
+      <div class="chart"><h3 data-en="Reigns of the Sasanian kings (years)">萨珊君主在位年数</h3><div class="bars" id="c5"></div></div>
+      <div class="chart"><h3 data-en="Events per era">各阶段大事数量</h3><div class="bars" id="c6"></div></div>
+      <div class="chart"><h3 data-en="Events by type">大事类别分布</h3><div class="bars" id="c7"></div></div>
+      <div class="chart"><h3 data-en="Famous people by field">各类名人人数</h3><div class="bars" id="c8"></div></div>
+      <div class="chart"><h3 data-en="Longest-lived monarchs (age)">最长寿的君主（岁）</h3><div class="bars" id="c9"></div></div>
+    </div>
+    <h3 data-en="Table of periods and dynasties">时期与王朝总表</h3>
+    <div class="scroll"><table id="dtable"><thead><tr><th data-en="Period">时期</th><th data-en="Dates">起止</th><th data-en="Length">存续</th><th data-en="Rulers">统治者数</th><th data-en="Capital">都城</th><th data-en="First">开创者</th><th data-en="Last">末代</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="view" id="v-sources">
+    <h2 data-en="Sources and notes">资料来源与说明</h2>
+    <div id="srcBody"></div>
+  </section>
+  <footer data-en="Compiled by Claude for learning. Early dates are approximate. Check important details against the source links in each pop-up.">本页内容由 Claude 整理，供学习参考。早期年代多为约数；重要细节请以弹窗中的原始资料链接为准。</footer>
+</main>

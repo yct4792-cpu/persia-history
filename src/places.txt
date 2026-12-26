@@ -1,0 +1,41 @@
+# old|original|modern_zh|modern_en|lon|lat|periods|desc_zh|desc_en
+苏萨|Susa (Šuš)|舒什（胡齐斯坦省）|Shush (Khuzestan)|48.25|32.19|elam,ach,alex,sel|埃兰与波斯帝国的重要都城，世界遗产。|A chief city of Elam and Persia, now World Heritage.
+安善|Anshan|马利扬遗址（法尔斯省）|Tall-e Malyan (Fars)|52.41|30.01|elam,media,ach|埃兰高地都城，居鲁士祖先自称“安善之王”。|Elam’s highland capital; Cyrus’s forebears were “kings of Anshan”.
+埃克巴坦那|Hagmatāna|哈马丹|Hamadan|48.52|34.80|media,ach,parthia|米底都城，后为波斯与安息的夏都。|Median capital, later a summer capital.
+帕萨尔加德|Pasargadae|帕萨尔加德（法尔斯省）|Pasargadae (Fars)|53.18|30.19|ach|居鲁士的都城与陵墓所在。|Cyrus’s capital and tomb.
+帕尔萨（波斯波利斯）|Pārsa / Persepolis|塔赫特贾姆希德（法尔斯省）|Takht-e Jamshid (Fars)|52.89|29.94|ach,alex|阿契美尼德的礼仪都城。|The ceremonial capital of the Achaemenids.
+萨迪斯|Sardis|萨尔特（土耳其马尼萨省）|Sart (Manisa, Turkey)|28.04|38.49|ach|吕底亚都城，御道西端。|Capital of Lydia and west end of the Royal Road.
+巴比伦|Babylon|希拉附近（伊拉克）|Near Hillah (Iraq)|44.42|32.54|ach,alex,sel|两河大都会，亚历山大在此病逝。|The great city where Alexander died.
+孟斐斯|Memphis|开罗以南（埃及）|South of Cairo (Egypt)|31.25|29.85|ach|波斯治埃及的行政中心。|Persian seat of government in Egypt.
+塞琉西亚|Seleucia on the Tigris|巴格达以南（伊拉克）|South of Baghdad (Iraq)|44.52|33.10|sel,parthia|塞琉古的东方都城。|The Seleucid eastern capital.
+尼萨|Nisa|阿什哈巴德附近（土库曼斯坦）|Near Ashgabat (Turkmenistan)|58.21|37.95|parthia|安息早期王城。|An early Parthian royal centre.
+泰西封|Ctesiphon (Tīsfūn)|马达因（巴格达东南，伊拉克）|Al-Mada’in (Iraq)|44.58|33.09|parthia,sas,rashidun|安息与萨珊的都城，大拱门尚存。|Capital of Parthians and Sasanians; its great arch still stands.
+古尔|Gor / Ardashir-Khwarrah|菲鲁扎巴德（法尔斯省）|Firuzabad (Fars)|52.57|28.85|sas|阿尔达希尔建的圆形城市。|Ardashir’s circular city.
+比沙普尔|Bishapur|卡泽伦附近（法尔斯省）|Near Kazerun (Fars)|51.57|29.78|sas|沙普尔一世的新城与胜利浮雕。|Shapur I’s new city with victory reliefs.
+贡迪沙普尔|Gondishapur|迪兹富勒东南（胡齐斯坦省）|South-east of Dezful (Khuzestan)|48.51|32.29|sas|以医学闻名的学术城。|A city famed for medical learning.
+伊什塔克尔|Istakhr|波斯波利斯附近（法尔斯省）|Near Persepolis (Fars)|52.91|29.98|sas|萨珊王室祖地。|Home town of the Sasanian house.
+雷伊|Rhaga / Rayy|德黑兰南郊雷伊市|Shahr-e Rey (Tehran)|51.44|35.59|media,parthia,buyid,seljuk|古代到中世纪的大城，毁于蒙古战火后衰落。|A great city until the Mongol wars.
+梅尔夫|Merv (Marw)|马雷附近（土库曼斯坦）|Near Mary (Turkmenistan)|62.19|37.66|sas,rashidun,seljuk,khwarazm|呼罗珊重镇，末代萨珊皇帝死于附近。|Great city of Khorasan near where the last Sasanian died.
+巴克特拉|Bactra|巴尔赫（阿富汗）|Balkh (Afghanistan)|66.90|36.76|bactria,sas,samanid|“众城之母”，东方文化中心。|The “mother of cities” of the east.
+和平城（巴格达）|Madinat al-Salam|巴格达（伊拉克）|Baghdad (Iraq)|44.37|33.32|abbasid,buyid,seljuk,ilkhan|阿拔斯的“和平城”。|The Abbasid “City of Peace”.
+内沙布尔|Nishapur (Nev-Shapur)|内沙布尔（呼罗珊）|Neyshabur (Khorasan)|58.80|36.21|tahirid,samanid,seljuk|海亚姆故乡。|Home of Omar Khayyam.
+图斯|Tus|马什哈德附近|Near Mashhad|59.52|36.48|ghaz,seljuk|菲尔多西与安萨里的故乡。|Home of Ferdowsi and al-Ghazali.
+布哈拉|Bukhara|布哈拉（乌兹别克斯坦）|Bukhara (Uzbekistan)|64.42|39.77|samanid,khwarazm|萨曼都城。|The Samanid capital.
+撒马尔罕|Maracanda|撒马尔罕（乌兹别克斯坦）|Samarkand (Uzbekistan)|66.98|39.65|ach,samanid,timurid|丝路名城，帖木儿的都城。|Silk Road city and Timur’s capital.
+扎兰季|Zarang|扎兰季（阿富汗尼姆鲁兹省）|Zaranj (Afghanistan)|61.86|30.96|saffarid|萨法尔王朝的根据地。|Saffarid base in Sistan.
+玉龙杰赤|Gurganj|库尼亚-乌尔根奇（土库曼斯坦）|Konye-Urgench (Turkmenistan)|59.15|42.33|khwarazm|花剌子模都城。|Capital of Khwarazm.
+阿剌模忒堡|Alamut (“eagle’s nest”)|加兹温东北山区|Mountains north-east of Qazvin|50.59|36.44|alamut|尼扎里派的主堡。|The chief Nizari castle.
+马拉盖|Maraga|马拉盖（东阿塞拜疆省）|Maragheh (East Azerbaijan)|46.24|37.39|ilkhan|天文台所在地。|Site of the observatory.
+苏丹尼耶|Soltaniyeh|苏丹尼耶（赞詹省）|Soltaniyeh (Zanjan)|48.80|36.44|ilkhan|伊儿汗新都，大圆顶为世界遗产。|Ilkhanid capital with a World Heritage dome.
+桃里寺（帖必力思）|Tabriz / Tauris|大不里士（东阿塞拜疆省）|Tabriz (East Azerbaijan)|46.29|38.07|ilkhan,turkmen,safavid,constit|蒙古、土库曼和萨法维初期的都城。元代文献称“帖必力思”。|Capital under Mongols, Turkmen and early Safavids.
+也里|Herat (Harī)|赫拉特（阿富汗）|Herat (Afghanistan)|62.20|34.35|timurid|帖木儿朝文化之都。|Timurid city of the arts.
+加兹温|Qazvin|加兹温|Qazvin|50.00|36.28|safavid|萨法维第二个都城。|The second Safavid capital.
+斯帕丹纳|Aspadana|伊斯法罕|Isfahan|51.67|32.65|seljuk,safavid,hotaki|塞尔柱与萨法维的名都。|Great capital of Seljuks and Safavids.
+忽鲁谟斯|Hormuz|霍尔木兹岛与阿巴斯港|Hormuz Island and Bandar Abbas|56.46|27.07|fragment,safavid,mojtaba|郑和船队到过的海港；今海峡是能源要道。|A port visited by Zheng He; the strait is now a vital oil route.
+马什哈德|Sanabad|马什哈德（礼萨呼罗珊省）|Mashhad|59.61|36.30|afshar,qajar1|第八伊玛目圣陵所在，纳迪尔的都城。|Shrine of the eighth Imam and Nader’s capital.
+设拉子|Shiraz|设拉子（法尔斯省）|Shiraz|52.54|29.61|buyid,fragment,zand|诗人之城与赞德都城。|City of poets and Zand capital.
+油田初发地|Masjed Soleyman oil field|马斯吉德苏莱曼|Masjed Soleyman|49.30|31.94|constit,mrp1|中东石油开发的起点。|Where Middle East oil began.
+阿巴丹|Abadan|阿巴丹（胡齐斯坦省）|Abadan|48.30|30.34|mrp1,khomeini|大炼油厂所在，两伊战争中遭围困。|Great refinery, besieged in the Iran–Iraq War.
+达尔·哈拉法|Tehran (Dar al-Khelafeh)|德黑兰|Tehran|51.39|35.69|qajar1,qajar2,reza,mrp2,khomeini,khamenei,mojtaba|1786年前后起成为首都。|Capital since about 1786.
+库姆|Qom|库姆|Qom|50.88|34.64|safavid,mrp2,khomeini,mojtaba|什叶派宗教学术中心。|Centre of Shi‘i learning.
+纳坦兹与福尔多|Natanz and Fordow|伊斯法罕与库姆省境内|Isfahan and Qom provinces|51.73|33.72|khamenei,mojtaba|铀浓缩设施，2025年遭轰炸。|Enrichment sites bombed in 2025.

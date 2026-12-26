@@ -1,0 +1,79 @@
+# zh|en|born|died|cat|period|desc_zh|desc_en|wiki_zh
+琐罗亚斯德|Zoroaster||-1000|宗教与哲人|iranian|琐罗亚斯德教创始人，宣扬智慧之主阿胡拉·马兹达与善恶之争。生活年代众说纷纭，从公元前1500年到前600年都有主张。|Founder of Zoroastrianism, preaching the Wise Lord Ahura Mazda and the struggle of good and evil. Proposed dates range from 1500 to 600 BC.|琐罗亚斯德
+摩尼|Mani|216|274|宗教与哲人|sas|创立摩尼教，以图画传教，死于狱中。其教远传罗马与中国。|Founder of Manichaeism, who taught with pictures and died in prison. His faith reached Rome and China.|摩尼
+马兹达克|Mazdak||528|宗教与哲人|sas|主张财产共享的宗教改革者，后被镇压处死。|A preacher of shared property, put to death in the crackdown.|马兹达克
+卡尔提尔|Kartir||293|宗教与哲人|sas|萨珊初期的大祭司，立铭文记述打击各种异教。|High priest of early Sasanian times whose inscriptions boast of suppressing other faiths.|卡尔提尔
+安世高|An Shigao||170|宗教与哲人|parthia|出身安息王族，出家后到洛阳译经，是汉地早期佛经翻译大师。|A Parthian prince turned monk who translated Buddhist texts in Luoyang.|安世高
+安萨里|al-Ghazali|1058|1111|宗教与哲人|seljuk|图斯人，曾主讲尼扎米亚学院，著《圣学复苏》，调和苏菲主义与正统教义。|Born at Tus, taught at the Nizamiyya and wrote the Revival of the Religious Sciences, joining Sufism with orthodoxy.|安萨里
+苏哈拉瓦迪|Suhrawardi|1154|1191|宗教与哲人|seljuk|照明学派哲学创立者，在阿勒颇被处死。|Founder of the Illuminationist school, executed at Aleppo.|苏哈拉瓦迪
+沙姆斯·大不里士|Shams Tabrizi|1185|1248|宗教与哲人|ilkhan|游方苏菲，鲁米的精神知己。|The wandering Sufi who transformed Rumi.|沙姆斯·大不里士
+穆拉·萨德拉|Mulla Sadra|1571|1636|宗教与哲人|safavid|萨法维时代最重要的哲学家，创“超越智慧”学派。|The chief philosopher of Safavid Iran, founder of “transcendent theosophy”.|穆拉·萨德拉
+塔希丽|Tahirih|1814|1852|社会改革者|qajar2|诗人、巴布信徒，曾公开揭去面纱宣讲，后被处死。|A poet and follower of the Bab who unveiled in public and was put to death.|塔希丽
+博尔佐叶|Borzuya|||科学与数学|sas|库思老一世的医生，赴印度带回《五卷书》并译成中古波斯语。生卒不详。|Physician to Khosrow I who brought Indian fables home and translated them. Dates unknown.|博尔佐伊
+花拉子密|al-Khwarizmi|780|850|科学与数学|abbasid|代数学奠基者，也推广印度数字。出身花剌子模。|Founder of algebra and promoter of Indian numerals, of Khwarazmian origin.|花拉子密
+拉齐|al-Razi|865|925|科学与数学|samanid|雷伊出生的名医和化学家，区分天花与麻疹。|A physician and chemist from Rayy who told smallpox from measles.|拉齐
+阿卜杜勒-拉赫曼·苏菲|al-Sufi|903|986|科学与数学|buyid|天文学家，著《恒星之书》。|Astronomer, author of the Book of Fixed Stars.|阿卜杜勒-拉赫曼·苏菲
+比鲁尼|al-Biruni|973|1048|科学与数学|ghaz|花剌子模学者，测算地球半径，写《印度志》。|A Khwarazmian polymath who measured the Earth’s radius and wrote a great book on India.|比鲁尼
+伊本·西那（阿维森纳）|Avicenna|980|1037|科学与数学|buyid|医学家与哲学家，著《医典》《治疗论》。生于布哈拉附近，长期在伊朗。|Physician and philosopher, author of the Canon and the Book of Healing. Born near Bukhara, long active in Iran.|伊本·西那
+卡拉吉|al-Karaji|953|1029|科学与数学|buyid|数学家，推进代数运算，还写过地下水开采的专著。|Mathematician who advanced algebra and wrote on finding underground water.|凯拉吉
+纳西尔丁·图西|Nasir al-Din Tusi|1201|1274|科学与数学|ilkhan|天文学家、哲学家，主持马拉盖天文台。|Astronomer and philosopher who led Maragheh observatory.|纳西尔丁·图西
+卡西|al-Kashi|1380|1429|科学与数学|timurid|卡尚人，把圆周率算到小数点后十六位，在撒马尔罕天文台工作。|From Kashan; calculated pi to 16 places and worked at the Samarkand observatory.|卡西
+玛丽亚姆·米尔扎哈尼|Maryam Mirzakhani|1977|2017|科学与数学|khamenei|数学家，首位获菲尔兹奖的女性。|Mathematician, the first woman to win the Fields Medal.|玛丽亚姆·米尔札哈尼
+鲁达基|Rudaki|858|941|诗人与作家|samanid|被称为波斯诗歌之父。|Called the father of Persian poetry.|鲁达基
+菲尔多西|Ferdowsi|940|1020|诗人与作家|ghaz|《列王纪》作者。|Author of the Shahnameh.|菲尔多西
+欧玛尔·海亚姆|Omar Khayyam|1048|1131|诗人与作家|seljuk|数学家、天文学家；四行诗《鲁拜集》经英译风靡世界。|Mathematician and astronomer whose quatrains, the Rubaiyat, became world famous in English.|欧玛尔·海亚姆
+阿塔尔|Attar|1145|1221|诗人与作家|khwarazm|苏菲诗人，著《百鸟朝凤》。|Sufi poet of The Conference of the Birds.|阿塔尔
+内扎米·甘贾维|Nizami Ganjavi|1141|1209|诗人与作家|seljuk|叙事长诗大师，《五卷诗》含《库思老与希琳》《蕾莉与马杰农》。|Master of narrative verse; his Five Treasures include Khosrow and Shirin and Layla and Majnun.|内扎米
+鲁米|Rumi|1207|1273|诗人与作家|ilkhan|苏菲大诗人，著《玛斯纳维》。|The great Sufi poet of the Masnavi.|鲁米
+萨迪|Saadi|1210|1291|诗人与作家|ilkhan|设拉子人，《蔷薇园》《果园》传诵至今。|Of Shiraz, author of The Rose Garden and The Orchard.|萨迪
+哈菲兹|Hafez|1315|1390|诗人与作家|fragment|抒情诗巅峰，歌德深受其影响。|The summit of Persian lyric, a deep influence on Goethe.|哈菲兹
+贾米|Jami|1414|1492|诗人与作家|timurid|帖木儿时代末期的大诗人和学者。|The great poet-scholar of the late Timurid age.|贾米
+萨迪克·赫达亚特|Sadegh Hedayat|1903|1951|诗人与作家|reza|现代波斯小说代表，《盲枭》作者。|A founder of modern Persian fiction, author of The Blind Owl.|萨迪克·赫达亚特
+尼玛·尤什吉|Nima Yushij|1897|1960|诗人与作家|reza|现代波斯“新诗”开创者。|Father of modern Persian free verse.|尼玛·尤什吉
+芙洛格·法罗赫扎德|Forough Farrokhzad|1934|1967|诗人与作家|mrp2|女诗人，大胆书写女性内心；车祸早逝。|A poet who wrote boldly of a woman’s inner life; died young in a car crash.|芙洛格·法洛克扎德
+索赫拉布·塞佩赫里|Sohrab Sepehri|1928|1980|诗人与作家|mrp2|诗人兼画家，诗风清静近禅。|Poet and painter of quiet, contemplative verse.|索赫拉布·塞佩赫里
+玛赞·莎塔碧|Marjane Satrapi|1969||诗人与作家|khamenei|图像小说《我在伊朗长大》作者。|Author of the graphic memoir Persepolis.|玛赞·莎塔碧
+巴尔巴德|Barbad|||艺术与音乐|sas|库思老二世的宫廷乐师，传说为一年每天各作一曲。生卒不详。|Court musician of Khosrow II, said to have composed a tune for every day. Dates unknown.|巴尔巴德
+比赫扎德|Behzad|1455|1536|艺术与音乐|timurid|波斯细密画大师。|The master of Persian miniature painting.|卡迈勒丁·比赫扎德
+礼萨·阿巴西|Reza Abbasi|1565|1635|艺术与音乐|safavid|伊斯法罕画派代表。|Leader of the Isfahan school of painting.|礼萨·阿巴西
+卡迈勒·穆尔克|Kamal-ol-Molk|1847|1940|艺术与音乐|qajar2|写实油画名家。|Iran’s great realist painter.|卡迈勒·穆尔克
+穆罕默德-礼萨·沙贾里安|Mohammad-Reza Shajarian|1940|2020|艺术与音乐|khamenei|传统声乐大师。|The great voice of classical Persian song.|穆罕默德-礼萨·沙贾里安
+古古什|Googoosh|1950||艺术与音乐|mrp2|流行天后，1979年后沉寂二十多年，2000年起在海外复出。|The queen of pop, silent for two decades after 1979 and performing abroad since 2000.|古古什
+阿巴斯·基亚罗斯塔米|Abbas Kiarostami|1940|2016|电影与体育|khamenei|导演，《樱桃的滋味》获戛纳金棕榈奖。|Director whose Taste of Cherry won the Palme d’Or.|阿巴斯·基亚罗斯塔米
+阿斯哈·法哈迪|Asghar Farhadi|1972||电影与体育|khamenei|《一次别离》《推销员》两度获奥斯卡。|Two Oscars, for A Separation and The Salesman.|阿斯哈·法哈迪
+贾法·帕纳西|Jafar Panahi|1960||电影与体育|khamenei|长期受禁令与监禁仍坚持拍片，2025年以《只是一场意外》获金棕榈。|Kept filming through bans and prison; won the Palme d’Or in 2025 for It Was Just an Accident.|贾法·帕纳西
+戈拉姆礼萨·塔赫提|Gholamreza Takhti|1930|1968|电影与体育|mrp2|摔跤奥运冠军，以侠义受人爱戴。|Olympic wrestling champion loved for his generosity.|戈拉姆雷扎·塔赫提
+阿里·代伊|Ali Daei|1969||电影与体育|khamenei|足球前锋，长期保持国家队进球世界纪录。|Striker who long held the men’s international scoring record.|阿里·代伊
+阿里·阿克巴尔·伊斯法哈尼|Ali Akbar Isfahani|||建筑与工程|safavid|伊斯法罕伊玛目清真寺的建筑师。生卒不详。|Architect of the Imam Mosque in Isfahan. Dates unknown.|沙阿清真寺
+谢赫·巴哈伊|Baha al-Din al-Amili|1547|1621|建筑与工程|safavid|学者兼工程师，参与伊斯法罕城市与水利规划。|Scholar and engineer who helped plan Isfahan and its water.|谢赫·巴哈伊
+侯赛因·阿马纳特|Hossein Amanat|1942||建筑与工程|mrp2|德黑兰自由塔设计者。|Designer of Tehran’s Azadi Tower.|侯赛因·阿马纳特
+苏雷纳|Surena|-84|-52|军人与抵抗者|parthia|卡莱之战的安息将领，胜后不久被国王处死。|Parthian victor of Carrhae, put to death soon after by his king.|苏雷纳
+巴赫拉姆·楚宾|Bahram Chobin||591|军人与抵抗者|sas|萨珊名将，起兵夺位，败后投突厥被刺。|A general who seized the throne, lost it and was murdered among the Turks.|巴赫拉姆·楚宾
+鲁斯塔姆·法鲁赫扎德|Rostam Farrokhzad||636|军人与抵抗者|sas|卡迪西亚之战的萨珊统帅，战死。|Sasanian commander killed at al-Qadisiyyah.|鲁斯塔姆·法鲁赫扎德
+艾布·穆斯林|Abu Muslim|718|755|军人与抵抗者|rashidun|阿拔斯革命的军事领袖，后被曼苏尔杀害。|Military leader of the Abbasid revolution, killed by al-Mansur.|艾布·穆斯林
+巴贝克·霍拉米|Babak Khorramdin|798|838|军人与抵抗者|abbasid|在阿塞拜疆山区抵抗哈里发二十年。|Resisted the caliphs from the hills of Azerbaijan for twenty years.|巴贝克·霍拉米
+卡西姆·苏莱曼尼|Qasem Soleimani|1957|2020|军人与抵抗者|khamenei|革命卫队“圣城军”指挥官，被美军无人机击杀。评价两极。|Commander of the Quds Force, killed by a US drone; views of him are sharply divided.|卡西姆·苏莱曼尼
+尼扎姆·穆尔克|Nizam al-Mulk|1018|1092|政治家|seljuk|塞尔柱名相，著《治国策》。|Great Seljuk vizier, author of the Book of Government.|尼扎姆·穆尔克
+拉施特丁|Rashid al-Din|1247|1318|政治家|ilkhan|伊儿汗宰相、医生与史学家。|Vizier, physician and historian of the Ilkhanate.|拉施特丁
+阿米尔·卡比尔|Amir Kabir|1807|1852|政治家|qajar2|改革派首相。|The reforming premier.|阿米尔·卡比尔
+艾哈迈德·盖瓦姆|Ahmad Qavam|1876|1955|政治家|mrp1|多次任首相，周旋使苏军撤出。|Several times premier; manoeuvred the Soviets out.|艾哈迈德·盖瓦姆
+穆罕默德·摩萨台|Mohammad Mosaddegh|1882|1967|政治家|mrp1|石油国有化的首相。|The premier who nationalised oil.|穆罕默德·摩萨台
+米尔-侯赛因·穆萨维|Mir-Hossein Mousavi|1942||政治家|khamenei|末任首相、2009年总统候选人，长期被软禁。|The last prime minister and 2009 candidate, long under house arrest.|米尔-侯赛因·穆萨维
+穆罕默德-贾瓦德·扎里夫|Mohammad Javad Zarif|1960||政治家|khamenei|核协议谈判时的外长。|Foreign minister who negotiated the nuclear deal.|穆罕默德·贾瓦德·扎里夫
+阿里·拉里贾尼|Ali Larijani|1958|2026|政治家|khamenei|长期任议长与国家安全要职，2026年3月遇袭身亡。|Longtime speaker and security chief, killed in March 2026.|阿里·拉里贾尼
+萨塔尔汗|Sattar Khan|1866|1914|军人与抵抗者|constit|立宪革命中坚守大不里士的民军首领。|Militia leader who held Tabriz for the constitution.|萨塔尔汗
+米尔扎·库切克汗|Mirza Kuchik Khan|1880|1921|军人与抵抗者|constit|吉兰“丛林运动”领袖。|Leader of the Jangal movement in Gilan.|米尔扎·库切克汗
+贾迈勒丁·阿富汗尼|Jamal al-Din al-Afghani|1838|1897|社会改革者|qajar2|泛伊斯兰主义思想家，支持烟草抗议。其出生地有伊朗、阿富汗两说。|Pan-Islamic thinker who backed the Tobacco Protest; born in Iran or Afghanistan, accounts differ.|哲马鲁丁·阿富汗尼
+阿里·沙里亚蒂|Ali Shariati|1933|1977|社会改革者|mrp2|社会学家，以革命化的什叶思想影响青年。|Sociologist whose revolutionary Shi‘ism moved a generation.|阿里·沙里亚蒂
+希林·伊巴迪|Shirin Ebadi|1947||社会改革者|khamenei|律师、人权活动者，2003年诺贝尔和平奖。|Lawyer and rights advocate, Nobel Peace Prize 2003.|希林·伊巴迪
+纳尔吉斯·穆罕默迪|Narges Mohammadi|1972||社会改革者|khamenei|人权活动者，在狱中获2023年诺贝尔和平奖。|Rights campaigner awarded the 2023 Nobel Peace Prize while in prison.|纳尔吉斯·穆罕默迪
+玛莎·阿米尼|Mahsa Amini|2000|2022|社会改革者|khamenei|因头巾问题被拘后死亡，她的名字成为抗议象征。|Died after detention over her headscarf; her name became the symbol of the protests.|玛莎·阿米尼之死
+费鲁兹·纳德里|Firouz Naderi|1946|2023|企业家与经济学家|khamenei|美国国家航空航天局喷气推进实验室高管，主持过火星探测项目。|A senior manager at NASA’s Jet Propulsion Laboratory who led Mars programmes.|费鲁兹·纳德里
+皮埃尔·奥米迪亚|Pierre Omidyar|1967||企业家与经济学家|khamenei|伊朗裔，eBay创办人（生于巴黎）。|Born in Paris to Iranian parents; founder of eBay.|皮埃尔·奥米迪亚
+希罗多德|Herodotus|-484|-425|旅行家与外来观察者|ach|希腊史家，《历史》是了解阿契美尼德的重要却需审慎的来源。|Greek historian, a vital if careful-use source on the Achaemenids.|希罗多德
+色诺芬|Xenophon|-430|-354|旅行家与外来观察者|ach|希腊军人作家，《长征记》《居鲁士的教育》。|Greek soldier-writer of the Anabasis and the Education of Cyrus.|色诺芬
+甘英|Gan Ying|||旅行家与外来观察者|parthia|东汉使者，97年到达安息西境。生卒不详。|Han envoy who reached the western edge of Parthia in 97. Dates unknown.|甘英
+马可·波罗|Marco Polo|1254|1324|旅行家与外来观察者|ilkhan|威尼斯旅行家，记述途经波斯见闻。|The Venetian who described Persia on his way.|马可·波罗
+伊本·白图泰|Ibn Battuta|1304|1369|旅行家与外来观察者|ilkhan|摩洛哥旅行家，到过设拉子、伊斯法罕与大不里士。|Moroccan traveller who visited Shiraz, Isfahan and Tabriz.|伊本·白图泰
+让·夏尔丹|Jean Chardin|1643|1713|旅行家与外来观察者|safavid|法国珠宝商，详记萨法维时代的伊斯法罕。|French jeweller who described Safavid Isfahan in detail.|让·夏尔丹
+爱德华·布朗|Edward Granville Browne|1862|1926|旅行家与外来观察者|constit|英国东方学家，著《波斯文学史》，同情立宪运动。|British scholar of Persian literature who sympathised with the constitutionalists.|爱德华·格兰维尔·布朗

@@ -1,0 +1,24 @@
+PARTIES = {'ind':('无党派','Independent','#64748b'), 'irp':('伊斯兰共和党','Islamic Republic Party','#15803d'), 'prag':('务实派（建设派）','Pragmatists','#0e7490'), 'ref':('改革派','Reformists','#2563eb'), 'prin':('原则派（强硬保守）','Principlists','#b91c1c'), 'mod':('温和派','Moderates','#7c3aed'), 'act':('代理','Acting','#a8a29e')}
+# (no, zh, en, party, [(start,end)], born, died, note_zh, q, note_en)
+PM = [
+ (1,'阿布哈桑·巴尼萨德尔','Abolhassan Banisadr','ind',[('1980-02-04','1981-06-22')],1933,2021,'首任总统，经济学者。与教士派冲突后被议会认定“无能”罢免，流亡法国。','阿布哈桑·巴尼萨德尔','The first president, an economist. Impeached after clashing with the clerical camp and fled to France.'),
+ (2,'穆罕默德-阿里·拉贾伊','Mohammad-Ali Rajai','irp',[('1981-08-02','1981-08-30')],1933,1981,'上任不到一个月即在爆炸中遇难。','穆罕默德-阿里·拉贾伊','Killed by a bomb less than a month after taking office.'),
+ (3,'阿里·哈梅内伊','Ali Khamenei','irp',[('1981-10-13','1989-08-03')],1939,2026,'两伊战争期间的总统，1989年转任最高领袖。','阿里·哈梅内伊','President through most of the Iran–Iraq War; became Supreme Leader in 1989.'),
+ (4,'阿克巴尔·哈什米·拉夫桑贾尼','Akbar Hashemi Rafsanjani','prag',[('1989-08-03','1997-08-03')],1934,2017,'主持战后重建与经济开放。','阿克巴尔·哈什米·拉夫桑贾尼','Led post-war rebuilding and some economic opening.'),
+ (5,'穆罕默德·哈塔米','Mohammad Khatami','ref',[('1997-08-03','2005-08-03')],1943,None,'高票当选的改革派，倡导公民社会与“文明对话”，受保守机构掣肘。','穆罕默德·哈塔米','A reformist elected by a landslide, who spoke of civil society and a “dialogue among civilisations” and was blocked by conservative bodies.'),
+ (6,'马哈茂德·艾哈迈迪内贾德','Mahmoud Ahmadinejad','prin',[('2005-08-03','2013-08-03')],1956,None,'民粹路线，核问题对抗与制裁升级；2009年连任引发大规模抗议。','马哈茂德·艾哈迈迪-内贾德','Populist and confrontational on the nuclear file, with sanctions rising. His disputed 2009 re-election set off mass protests.'),
+ (7,'哈桑·鲁哈尼','Hassan Rouhani','mod',[('2013-08-03','2021-08-03')],1948,None,'促成2015年核协议；2018年美国退出后经济重创。','哈桑·鲁哈尼','Secured the 2015 nuclear deal; the US exit in 2018 hit the economy hard.'),
+ (8,'易卜拉欣·莱希','Ebrahim Raisi','prin',[('2021-08-03','2024-05-19')],1960,2024,'前司法总监。任内爆发“女性、生命、自由”运动；2024年直升机失事身亡。','易卜拉欣·莱希','A former judiciary chief. The Woman, Life, Freedom protests broke out in his term; he died in a helicopter crash in 2024.'),
+ (None,'穆罕默德·穆赫贝尔','Mohammad Mokhber','act',[('2024-05-19','2024-07-28')],1955,None,'莱希遇难后以第一副总统代行职务。','穆罕默德·穆赫贝尔','First vice president who acted after Raisi’s death.'),
+ (9,'马苏德·佩泽希齐扬','Masoud Pezeshkian','ref',[('2024-07-28',None)],1954,None,'心脏外科医生出身的改革派。任内经历2025年与2026年两场战争与大规模抗议。','马苏德·佩泽希齐扬','A reformist heart surgeon. His term has seen the wars of 2025 and 2026 and mass protests.'),
+]
+# supreme leaders (no, zh, en, start, end, born, died, note_zh, q, note_en)
+PRES = [
+ (1,'鲁霍拉·霍梅尼','Ruhollah Khomeini','1979-12-03','1989-06-03',1902,1989,'革命领袖，提出“教法学家监护”。1979年2月回国后即掌实权，同年12月新宪法确立最高领袖一职。','鲁霍拉·霍梅尼','Leader of the revolution and author of the “guardianship of the jurist”. In charge from February 1979; the constitution ratified that December created the office.'),
+ (2,'阿里·哈梅内伊','Ali Khamenei','1989-06-04','2026-02-28',1939,2026,'任期近37年，掌控军队、司法与广播。2026年2月28日在美以空袭中身亡。','阿里·哈梅内伊','Ruled for nearly 37 years with command over the military, judiciary and broadcasting. Killed in US–Israeli strikes on 28 February 2026.'),
+ (3,'穆杰塔巴·哈梅内伊','Mojtaba Khamenei','2026-03-08',None,1969,None,'哈梅内伊之子，2026年3月由专家会议推举。据2026年12月的报道，他上任以来一直没有公开露面。','穆杰塔巴·哈梅内伊','Khamenei’s son, chosen by the Assembly of Experts in March 2026. Reports in December 2026 say he has not appeared in public since.'),
+]
+# prime ministers (no, zh, en, years)
+VPS = [
+ ('米尔扎·纳斯鲁拉汗','Mirza Nasrullah Khan',1906,1907),('阿明·苏丹（阿塔巴克）','Amin al-Soltan',1907,1907),('塞帕赫达尔','Sepahdar Tonekaboni',1909,1910),('莫斯陶菲·马马利克','Mostowfi ol-Mamalek',1910,1911),('沃苏格·道莱','Vosuq od-Dowleh',1918,1920),('赛义德·齐亚丁','Zia ol Din Tabatabaee',1921,1921),('艾哈迈德·盖瓦姆','Ahmad Qavam',1921,1922),('礼萨汗','Reza Khan',1923,1925),('穆罕默德-阿里·福鲁吉','Mohammad Ali Foroughi',1925,1926),('迈赫迪戈利·赫达亚特','Mehdi Qoli Hedayat',1927,1933),('福鲁吉（再任）','Mohammad Ali Foroughi',1933,1935),('马哈穆德·贾姆','Mahmoud Jam',1935,1939),('阿里·曼苏尔','Ali Mansur',1940,1941),('福鲁吉（三任）','Mohammad Ali Foroughi',1941,1942),('盖瓦姆（再任）','Ahmad Qavam',1942,1943),('穆罕默德·萨埃德','Mohammad Sa\'ed',1944,1944),('盖瓦姆（三任）','Ahmad Qavam',1946,1947),('阿里·拉兹马拉','Haj Ali Razmara',1950,1951),('穆罕默德·摩萨台','Mohammad Mosaddegh',1951,1953),('法兹卢拉·扎赫迪','Fazlollah Zahedi',1953,1955),('侯赛因·阿拉','Hossein Ala\'',1955,1957),('马努切赫尔·埃格巴尔','Manouchehr Eghbal',1957,1960),('阿里·阿米尼','Ali Amini',1961,1962),('阿萨杜拉·阿拉姆','Asadollah Alam',1962,1964),('哈桑-阿里·曼苏尔','Hassan Ali Mansur',1964,1965),('阿米尔-阿巴斯·胡韦达','Amir-Abbas Hoveyda',1965,1977),('贾姆希德·阿穆泽加尔','Jamshid Amouzegar',1977,1978),('贾法尔·沙里夫-埃马米','Jafar Sharif-Emami',1978,1978),('阿兹哈里将军','Gholam Reza Azhari',1978,1979),('沙普尔·巴赫蒂亚尔','Shapour Bakhtiar',1979,1979),('迈赫迪·巴扎尔甘（临时政府）','Mehdi Bazargan',1979,1979),('穆罕默德-阿里·拉贾伊','Mohammad-Ali Rajai',1980,1981),('穆罕默德-贾瓦德·巴霍纳尔','Mohammad-Javad Bahonar',1981,1981),('米尔-侯赛因·穆萨维（末任首相，1989年废除首相职位）','Mir-Hossein Mousavi',1981,1989),
+]

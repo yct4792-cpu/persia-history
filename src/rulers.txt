@@ -1,0 +1,229 @@
+# zh|en|start|end|approx|born|died|wiki_zh|note_zh|note_en
+#elam
+普祖尔-因舒辛纳克|Puzur-Inshushinak|-2100|-2090|1|||普祖尔·因舒辛纳克|苏萨与阿万的统治者，使用线形埃兰文字刻铭，一度扩张到两河边缘。|Ruler of Susa and Awan who left Linear Elamite inscriptions and pushed toward Mesopotamia.
+恩塔什-纳皮里沙|Untash-Napirisha|-1340|-1300|1|||乌恩塔什-纳皮里沙|建造乔加赞比尔塔庙城，这是两河流域以外保存最好的塔庙之一。|Built the ziggurat city of Chogha Zanbil, one of the best-preserved ziggurats outside Mesopotamia.
+舒特鲁克-纳洪特|Shutruk-Nakhunte|-1185|-1155|1|||舒特鲁克-纳洪特|远征巴比伦尼亚，把《汉谟拉比法典》石碑和纳拉姆辛胜利碑运回苏萨。|Raided Babylonia and carried the Hammurabi code and the Naram-Sin stele home to Susa.
+希尔哈克-因舒辛纳克|Shilhak-Inshushinak|-1150|-1120|1|||希尔哈克-因舒辛纳克|中埃兰盛期的国王，多次出兵两河，并大修神庙。|A king of Elam’s Middle period height, who campaigned in Mesopotamia and restored temples.
+特乌曼|Teumman|-664|-653|1|||特乌曼|新埃兰国王，在乌莱河之战败于亚述的亚述巴尼拔并被斩首。|Neo-Elamite king beheaded after losing to Ashurbanipal of Assyria at the Ulai River.
+胡班-哈尔塔什三世|Humban-Haltash III|-648|-645|1|||胡班-哈尔塔什三世|亚述攻破苏萨时的埃兰国王，之后埃兰大势已去。|King when Assyria sacked Susa; Elam never recovered.
+#media
+迪奥塞斯|Deioces|-700|-647|1||||希罗多德笔下米底的第一位王，建七重城墙的埃克巴坦那。故事带有传说色彩。|The first Median king in Herodotus, builder of seven-walled Ecbatana. The account is partly legendary.
+弗拉欧尔特斯|Phraortes|-647|-625|1||||相传征服波斯人，进攻亚述时战死。|Said to have subdued the Persians and to have died attacking Assyria.
+基亚克萨雷斯|Cyaxares|-625|-585|1||-585|基亚克萨雷斯|改组军队，公元前612年与巴比伦联手灭亚述；与吕底亚因日食而停战议和。|Reformed the army, destroyed Assyria with Babylon in 612 BC and made peace with Lydia after an eclipse.
+阿斯提阿格斯|Astyages|-585|-550|1|||阿斯提阿格斯|米底末王，被外孙（据希罗多德）居鲁士推翻。|The last Median king, overthrown by Cyrus, his grandson according to Herodotus.
+#ach
+居鲁士二世（大帝）|Cyrus the Great|-559|-530|0|-600|-530|居鲁士二世|波斯帝国的建立者。先后征服米底、吕底亚、巴比伦，允许犹太人返回耶路撒冷重建圣殿。战死于东北边境。|Founder of the Persian Empire. Took Media, Lydia and Babylon and let the Jews return to rebuild their temple. Died campaigning in the north-east.
+冈比西斯二世|Cambyses II|-530|-522|0||-522|冈比西斯二世|居鲁士之子，公元前525年征服埃及。归途中去世。|Son of Cyrus, conqueror of Egypt in 525 BC. Died on the way home.
+巴尔迪亚（或冒名者高墨达）|Bardiya|-522|-522|0||-522|高墨达|自称居鲁士之子的短暂国王。大流士碑文说他是冒名的祭司高墨达，不少学者怀疑这是大流士的宣传。|A brief king who claimed to be Cyrus’s son. Darius calls him the impostor Gaumata; many scholars suspect that is Darius’s own story.
+大流士一世（大帝）|Darius the Great|-522|-486|0|-550|-486|大流士一世|平定各地叛乱，划分行省、统一税制与币制、修御道、开运河、建波斯波利斯。公元前490年马拉松失利。|Crushed revolts, organised satrapies, tax and coinage, built the Royal Road, a Nile–Red Sea canal and Persepolis. Lost at Marathon in 490 BC.
+薛西斯一世|Xerxes I|-486|-465|0|-518|-465|薛西斯一世|亲征希腊，焚雅典，但在萨拉米斯海战失利。建造波斯波利斯的百柱殿等。后遭宫廷刺杀。|Invaded Greece and burned Athens but lost the sea battle of Salamis. Built much of Persepolis; murdered in a palace plot.
+阿尔塔薛西斯一世|Artaxerxes I|-465|-424|0||-424|阿尔塔薛西斯一世|长期在位。与希腊议和（所谓卡里阿斯和约）。|A long reign that ended open war with Athens (the so-called Peace of Callias).
+薛西斯二世|Xerxes II|-424|-424|0||-424||在位仅约45天即被杀。|Murdered after about 45 days.
+塞基狄亚努斯|Sogdianus|-424|-423|0||-423||杀兄夺位，数月后被大流士二世处死。|Took the throne by killing his half-brother; executed months later by Darius II.
+大流士二世|Darius II|-423|-404|0||-404|大流士二世|利用希腊内战，资助斯巴达，收复小亚细亚沿海。|Used the Peloponnesian War, funding Sparta to win back the Greek coast of Asia Minor.
+阿尔塔薛西斯二世|Artaxerxes II|-404|-358|0||-358|阿尔塔薛西斯二世|在库纳克萨击败争位的弟弟小居鲁士。在位最久的阿契美尼德君主。|Defeated his brother Cyrus the Younger at Cunaxa. The longest reign of the dynasty.
+阿尔塔薛西斯三世|Artaxerxes III|-358|-338|0||-338|阿尔塔薛西斯三世|铁腕镇压总督叛乱，公元前343年重新征服埃及。后被宦官巴戈阿斯毒杀。|Suppressed rebel satraps and reconquered Egypt in 343 BC. Poisoned by the eunuch Bagoas.
+阿尔塞斯（阿尔塔薛西斯四世）|Artaxerxes IV|-338|-336|0||-336||被巴戈阿斯扶立又毒杀。|Raised to the throne and then poisoned by Bagoas.
+大流士三世|Darius III|-336|-330|0|-380|-330|大流士三世|在伊苏斯和高加米拉两次败给亚历山大，逃亡途中被部下杀害。|Beaten by Alexander at Issus and Gaugamela and killed by his own men while fleeing.
+#alex
+亚历山大三世（大帝）|Alexander the Great|-330|-323|0|-356|-323|亚历山大大帝|马其顿国王。征服波斯后继续东征至印度河流域，32岁病死巴比伦。波斯传统中他既是毁灭者，也在后世传奇里成为“伊斯坎德尔”。|King of Macedon who took Persia and marched to the Indus, dying at Babylon at 32. Persian tradition saw him as a destroyer, later also as the legendary Iskandar.
+#sel
+塞琉古一世|Seleucus I|-312|-281|0|-358|-281|塞琉古一世|亚历山大部将，公元前312年收复巴比伦，东抵印度河，建塞琉古王朝。遇刺身亡。|Alexander’s general who retook Babylon in 312 BC and ruled as far as the Indus. Assassinated.
+安条克一世|Antiochus I|-281|-261|0||-261|安条克一世|母亲是粟特贵族之女阿帕玛。在东方建城、经营伊朗。|Son of the Sogdian Apama; founded cities across the east.
+安条克二世|Antiochus II|-261|-246|0||-246|安条克二世|在位期间巴克特里亚与帕提亚开始脱离。|Bactria and Parthia began to break away in his time.
+塞琉古二世|Seleucus II|-246|-225|0||-225|塞琉古二世|内忧外患中无力收回东方。|Too beset at home to win back the east.
+安条克三世（大帝）|Antiochus III|-222|-187|0|-242|-187|安条克三世|东征一度迫使安息和巴克特里亚称臣；后被罗马击败。|His eastern campaign made Parthia and Bactria submit for a time; later beaten by Rome.
+安条克四世|Antiochus IV|-175|-164|0||-164|安条克四世|推行希腊化政策引发犹太起义，死于伊朗。|His Hellenising policy sparked the Maccabean revolt; he died in Iran.
+安条克七世|Antiochus VII|-138|-129|0||-129|安条克七世|最后一次认真收复伊朗的尝试，公元前129年战败身死。|The last serious Seleucid bid to retake Iran; killed in 129 BC.
+#bactria
+狄奥多特一世|Diodotus I|-250|-235|1|||狄奥多图斯一世|塞琉古的巴克特里亚总督，自立为王。|The Seleucid governor who made Bactria independent.
+欧西德莫斯一世|Euthydemus I|-230|-200|1|||欧西德莫斯一世|抵挡住安条克三世两年围城，得到承认。|Held out two years against Antiochus III and won recognition.
+德米特里一世|Demetrius I|-200|-180|1|||德米特里一世|翻越兴都库什进入印度西北。|Crossed the Hindu Kush into north-western India.
+欧克拉提德一世|Eucratides I|-170|-145|1|||欧克拉提德一世|铸造古代最大的金币之一，后被儿子所杀。|Struck one of the largest gold coins of antiquity; killed by his son.
+赫利奥克勒斯一世|Heliocles I|-145|-130|1||||巴克特里亚最后的希腊王，游牧民南下后亡国。|The last Greek king of Bactria before the nomads overran it.
+#parthia
+阿尔沙克一世|Arsaces I|-247|-217|1|||阿尔沙克一世|帕尼游牧首领，夺取帕提亚行省，建阿尔沙克王朝。后世安息王都沿用“阿尔沙克”之名。|A Parni chief who seized Parthia province. Later Parthian kings all took the name Arsaces.
+阿尔沙克二世|Arsaces II|-217|-191|1||||向安条克三世称臣求和，保住王国。|Submitted to Antiochus III and kept his kingdom.
+弗拉阿特斯一世|Phraates I|-176|-171|1||||征服里海南岸的马尔德人。|Subdued the Mardians south of the Caspian.
+米特里达梯一世|Mithridates I|-171|-132|0||-132|米特里达梯一世 (帕提亚)|安息的真正缔造者，夺取米底和两河流域，俘虏塞琉古王德米特里二世。|The real maker of the empire: took Media and Mesopotamia and captured the Seleucid Demetrius II.
+弗拉阿特斯二世|Phraates II|-132|-127|0||-127||击败安条克七世，又在抗击东方游牧民时阵亡。|Defeated Antiochus VII, then fell fighting eastern nomads.
+阿尔达班一世|Artabanus I|-127|-124|1||-124||与游牧的吐火罗人作战负伤而死。|Died of a wound fighting the Tocharians.
+米特里达梯二世（大帝）|Mithridates II|-124|-91|1||-91|米特里达梯二世 (帕提亚)|稳定东方，自称“王中之王”。汉武帝使者首次到达安息，就在他的时代。|Secured the east and took the title King of Kings. The first Han envoys reached Parthia in his reign.
+哥塔尔泽斯一世|Gotarzes I|-91|-81|1||||内部争位时期的国王。|A king of a period of rival claimants.
+奥罗德斯一世|Orodes I|-81|-75|1||||同属内乱时期。|Another ruler of the troubled decades.
+西纳特鲁克斯|Sinatruces|-75|-69|1||||高龄即位，恢复部分秩序。|Came to the throne in old age and restored some order.
+弗拉阿特斯三世|Phraates III|-69|-57|1||-57||周旋于罗马与亚美尼亚之间，被儿子所杀。|Balanced between Rome and Armenia; killed by his sons.
+米特里达梯三世|Mithridates III|-57|-54|1||-54||与弟弟奥罗德斯争位失败被处死。|Lost a civil war with his brother Orodes and was executed.
+奥罗德斯二世|Orodes II|-57|-37|1||-37|奥罗德斯二世|公元前53年将军苏雷纳在卡莱大败克拉苏。王子帕科罗斯一度攻入叙利亚。|In 53 BC his general Surena destroyed Crassus at Carrhae. His son Pacorus later overran Syria.
+弗拉阿特斯四世|Phraates IV|-37|-2|1||-2|弗拉阿特斯四世|击退安东尼远征；后与奥古斯都议和，归还罗马军旗。|Repelled Mark Antony, then made peace with Augustus and returned the captured Roman standards.
+弗拉阿特斯五世|Phraates V|-2|4|1||||与母亲穆萨共治，后被推翻。|Ruled with his mother Musa until overthrown.
+沃诺内斯一世|Vonones I|8|12|1||||在罗马长大，回国后因作风“罗马化”被赶走。|Raised in Rome and rejected at home as too Roman.
+阿尔达班二世|Artabanus II|12|38|1||||重振王权，与罗马争夺亚美尼亚。旧史书常称阿尔达班三世。|Restored royal power and contested Armenia with Rome. Older books call him Artabanus III.
+瓦尔达内斯一世|Vardanes I|40|46|1||||与哥塔尔泽斯二世争位，收复塞琉西亚。|Fought Gotarzes II for the throne and retook Seleucia.
+哥塔尔泽斯二世|Gotarzes II|40|51|1||-51||留下贝希斯敦浮雕的内战胜者。|Victor of the civil war; left a relief at Behistun.
+沃洛加西斯一世|Vologases I|51|78|1||||立弟提里达特为亚美尼亚王，与罗马达成长期妥协。相传下令搜集《阿维斯塔》残篇。|Put his brother Tiridates on the Armenian throne under a lasting deal with Rome. Said to have had the Avesta collected.
+帕科罗斯二世|Pacorus II|78|110|1||||班超部将甘英出使大秦（97年）时到达安息西界，即在其时。|The Han envoy Gan Ying reached Parthia’s western edge in 97 during his reign.
+奥斯罗埃斯一世|Osroes I|109|129|1||||图拉真攻入两河，一度占领泰西封。|Trajan invaded and briefly took Ctesiphon.
+沃洛加西斯三世|Vologases III|110|147|1||||长期与对手分治帝国。|Ruled long alongside rival kings.
+沃洛加西斯四世|Vologases IV|147|191|1||||与罗马战争失利，泰西封再度被毁。|Lost a war with Rome that saw Ctesiphon sacked again.
+沃洛加西斯五世|Vologases V|191|208|1||||塞维鲁攻陷泰西封。|Septimius Severus sacked Ctesiphon.
+沃洛加西斯六世|Vologases VI|208|228|1||||与弟阿尔达班四世分庭抗礼。|Divided the realm with his brother Artabanus IV.
+阿尔达班四世|Artabanus IV|213|224|1||224|阿尔达班五世|末代安息大王，曾击败罗马皇帝马克里努斯，224年在霍尔米兹达干战死。|The last great Parthian king; beat the Roman emperor Macrinus, then fell to Ardashir at Hormozgan in 224.
+#sas
+阿尔达希尔一世|Ardashir I|224|242|0|180|242|阿尔达希尔一世|法尔斯地方贵族，推翻安息，称“伊朗诸王之王”，扶持琐罗亚斯德教。|A Fars noble who overthrew Parthia, styled himself King of Kings of Iran and backed Zoroastrianism.
+沙普尔一世|Shapur I|240|270|0|215|270|沙普尔一世|击败三位罗马皇帝，260年生俘瓦勒良。修建比沙普尔城。|Bested three Roman emperors, taking Valerian prisoner in 260. Built Bishapur.
+霍尔米兹德一世|Hormizd I|270|271|0||271||在位约一年。|Reigned about a year.
+巴赫拉姆一世|Bahram I|271|274|0||274||在位时先知摩尼被囚死。|The prophet Mani died in prison in his reign.
+巴赫拉姆二世|Bahram II|274|293|0||293||大祭司卡尔提尔权势极盛。|The high priest Kartir was at the height of his power.
+巴赫拉姆三世|Bahram III|293|293|0||||即位数月被叔祖纳尔塞推翻。|Deposed within months by Narseh.
+纳尔塞|Narseh|293|302|0||302||败于罗马，签尼西比斯和约割地。|Lost to Rome and gave up land in the Peace of Nisibis.
+霍尔米兹德二世|Hormizd II|302|309|0||309||死后贵族废其长子。|On his death the nobles set aside his eldest son.
+沙普尔二世|Shapur II|309|379|0|309|379|沙普尔二世|据说尚在母腹便被立为王，在位七十年。与罗马长期作战，363年击退尤利安。|Said to have been crowned before birth, he reigned 70 years, fighting Rome and repelling Julian in 363.
+阿尔达希尔二世|Ardashir II|379|383|0||||被贵族废黜。|Deposed by the nobles.
+沙普尔三世|Shapur III|383|388|0||388||与罗马协议瓜分亚美尼亚。|Agreed with Rome to partition Armenia.
+巴赫拉姆四世|Bahram IV|388|399|0||399||遇刺身亡。|Assassinated.
+叶兹德格德一世|Yazdegerd I|399|420|0||420|伊嗣俟一世|对基督徒较宽容，与拜占庭和睦，却被祭司贵族称作“罪人”。|Tolerant to Christians and at peace with Byzantium; priests and nobles called him “the sinner”.
+巴赫拉姆五世（猎野驴者）|Bahram V|420|438|0|400|438|巴赫拉姆五世|诗歌中的传奇猎手“巴赫拉姆·古尔”。抵御嚈哒人。|The legendary hunter Bahram Gur of Persian poetry. Fought off eastern nomads.
+叶兹德格德二世|Yazdegerd II|438|457|0||457||强迫亚美尼亚改宗，引发451年阿瓦拉伊尔之战。|His pressure on Armenian Christians led to the battle of Avarayr in 451.
+霍尔米兹德三世|Hormizd III|457|459|0||459||与兄弟卑路斯争位。|Lost a struggle with his brother Peroz.
+卑路斯一世|Peroz I|459|484|0||484|卑路斯一世|遭遇大旱；两次败给嚈哒，最终阵亡。|Faced a great drought; twice beaten by the Hephthalites and killed.
+巴拉什|Balash|484|488|0||||向嚈哒纳贡求稳，后被废。|Paid tribute to the Hephthalites and was deposed.
+卡瓦德一世|Kavad I|488|531|0|473|531|卡瓦德一世|支持主张均财的马兹达克，一度被废后复位（496—498年间由扎马斯普代位）。|Backed the egalitarian preacher Mazdak, was deposed (Zamasp ruled 496–498) and returned.
+库思老一世（不朽灵魂）|Khosrow I|531|579|0|512|579|库思老一世|改革税制和军队，镇压马兹达克派，收容希腊哲学家，翻译印度《五卷书》。萨珊盛世。|Reformed tax and army, crushed the Mazdakites, sheltered Greek philosophers and had Indian fables translated. The dynasty’s golden age.
+霍尔米兹德四世|Hormizd IV|579|590|0||590||压制贵族与祭司，被政变推翻。|Curbed nobles and priests and fell to a coup.
+库思老二世（胜利者）|Khosrow II|590|628|0|570|628|库思老二世|借拜占庭之力复位；后大举西征，占叙利亚、埃及，围君士坦丁堡。被希拉克略反攻后遭废杀。诗中他与希琳的爱情很有名。|Regained his throne with Byzantine help, then conquered Syria and Egypt and besieged Constantinople. Overthrown after Heraclius struck back. Famous in poetry for his love of Shirin.
+卡瓦德二世|Kavad II|628|628|0||628||弑父即位，与拜占庭议和，数月后死于瘟疫。|Took the throne by killing his father, made peace and died of plague within months.
+阿尔达希尔三世|Ardashir III|628|630|0||630||幼主，被将军沙赫尔巴拉兹所杀。|A child king killed by the general Shahrbaraz.
+沙赫尔巴拉兹|Shahrbaraz|630|630|0||630||夺位的名将，约四十天后被杀。|A general who seized the throne and was killed after about forty days.
+普兰杜赫特（女王）|Boran|630|631|1||632|普兰杜赫特|库思老二世之女，少见的女性君主，试图恢复秩序。|Daughter of Khosrow II, one of Iran’s rare ruling queens, who tried to restore order.
+阿扎尔米杜赫特（女王）|Azarmidokht|630|631|1||631||普兰之妹，短暂在位。|Boran’s sister, who reigned briefly.
+叶兹德格德三世|Yazdegerd III|632|651|0|624|651|伊嗣俟三世|末代皇帝。阿拉伯军队进攻下节节东退，651年在梅尔夫被害。|The last Sasanian, driven east by the Arabs and killed at Merv in 651.
+卑路斯（流亡王子）|Peroz III|651|679|1|636|679|卑路斯 (叶嗣俟三世之子)|叶兹德格德三世之子。唐高宗时设波斯都督府，授其为都督，后来长安任右武卫将军，客死唐朝。|Son of Yazdegerd III. The Tang made him governor of a “Persian Area Command”; he later served as a general in Chang’an and died there.
+#rashidun
+欧麦尔（哈里发）|Umar|634|644|0|584|644|欧麦尔·本·赫塔卜|卡迪西亚与尼哈旺德之战时的哈里发。被一名波斯籍奴隶刺杀。|Caliph at the time of al-Qadisiyyah and Nahavand; killed by a Persian slave.
+阿里（哈里发）|Ali|656|661|0|600|661|阿里·本·艾比·塔利卜|第四任哈里发，什叶派尊为第一伊玛目。|The fourth caliph, honoured by Shi‘is as the first Imam.
+穆阿维叶一世|Muawiyah I|661|680|0|602|680|穆阿维叶一世|倭马亚王朝创立者。|Founder of the Umayyad dynasty.
+阿卜杜勒·马立克|Abd al-Malik|685|705|0|646|705|阿卜杜勒-马利克·本·马尔万|在位时行政文书改用阿拉伯语，东方总督哈查只以强硬著称。|Made Arabic the language of government; his viceroy in the east, al-Hajjaj, was famously harsh.
+麦尔旺二世|Marwan II|744|750|0|691|750|马尔万二世|末代倭马亚哈里发，败给呼罗珊起兵的阿拔斯军。|The last Umayyad of Damascus, beaten by the Abbasid army from Khorasan.
+#abbasid
+萨法赫|al-Saffah|750|754|0|721|754|阿布·阿拔斯|阿拔斯王朝首任哈里发。|First Abbasid caliph.
+曼苏尔|al-Mansur|754|775|0|714|775|曼苏尔 (哈里发)|建巴格达城；处死革命功臣艾布·穆斯林。|Founded Baghdad and put Abu Muslim, maker of the revolution, to death.
+哈伦·拉希德|Harun al-Rashid|786|809|0|763|809|哈伦·拉希德|《一千零一夜》里的哈里发。803年清洗波斯裔的巴尔马克家族。|The caliph of the Arabian Nights; destroyed the Persian Barmakid family in 803.
+马蒙|al-Ma'mun|813|833|0|786|833|马蒙|母亲是波斯人，以梅尔夫为基地赢得内战，大力资助翻译。|Born of a Persian mother, won a civil war from Merv and sponsored translation.
+#tahirid
+塔希尔一世|Tahir I|821|822|0|776|822|塔希尔·本·侯赛因|马蒙的功臣，出任呼罗珊长官，去世前在礼拜中不再提哈里发之名。|Al-Ma’mun’s general, governor of Khorasan, who dropped the caliph’s name from prayers just before he died.
+阿卜杜拉·本·塔希尔|Abdallah ibn Tahir|828|845|0|798|845||塔希尔王朝最能干的君主，整顿水利税收。|The ablest Tahirid, who ordered water rights and taxes.
+塔希尔二世|Tahir II|845|862|0||862||守成之主。|A steady ruler.
+穆罕默德·本·塔希尔|Muhammad ibn Tahir|862|873|0|||　|873年被萨法尔人俘虏，王朝终结。|Captured by the Saffarids in 873.
+#saffarid
+雅库布·本·莱斯|Ya'qub ibn al-Layth|861|879|0|840|879|雅库布·本·莱斯|铜匠出身的创业者，876年进军巴格达在代尔阿库尔受挫。|The coppersmith founder, checked at Dayr al-Aqul on his march to Baghdad in 876.
+阿慕尔·本·莱斯|Amr ibn al-Layth|879|901|0||902||被萨曼的伊斯玛仪击败俘虏，解送巴格达处死。|Captured by Isma‘il Samani and executed in Baghdad.
+艾布·贾法尔·艾哈迈德|Abu Ja'far Ahmad|923|963|0||963||让锡斯坦的王朝复兴，以文艺赞助闻名。|Revived the house in Sistan and was a noted patron.
+哈拉夫·本·艾哈迈德|Khalaf ibn Ahmad|963|1003|0|937|1009||被伽色尼的马哈茂德攻灭。|Overthrown by Mahmud of Ghazni.
+#samanid
+纳斯尔一世|Nasr I|864|892|0||892||受封河中，定都撒马尔罕。|Invested with Transoxiana, ruled from Samarkand.
+伊斯玛仪·萨曼尼|Ismail Samani|892|907|0|849|907|伊斯梅尔·萨马尼|王朝实际缔造者，击败萨法尔，以公正闻名；塔吉克斯坦尊为国父。|The real builder of the state, who beat the Saffarids; honoured today as father of the Tajik nation.
+艾哈迈德二世|Ahmad Samani|907|914|0||914||遇刺身亡。|Murdered.
+纳斯尔二世|Nasr II|914|943|0|906|943||盛世君主，诗人鲁达基在其宫廷。|The high point; the poet Rudaki served at his court.
+努哈一世|Nuh I|943|954|0||954||军人势力上升。|The army commanders grew strong.
+阿卜杜勒·马立克一世|Abd al-Malik I|954|961|0||961||坠马身亡。|Killed in a fall from his horse.
+曼苏尔一世|Mansur I|961|976|0||976||大臣巴尔阿米把塔巴里史书译成波斯语。|His vizier Bal‘ami put al-Tabari’s history into Persian.
+努哈二世|Nuh II|976|997|0|963|997||少年伊本·西那曾为他治病并用其图书馆。|The young Avicenna treated him and used his library.
+曼苏尔二世|Mansur II|997|999|0||||被废并弄瞎。|Deposed and blinded.
+阿卜杜勒·马立克二世|Abd al-Malik II|999|999|0||||999年喀喇汗人攻入布哈拉。|The Qarakhanids took Bukhara in 999.
+#buyid
+伊马德·道莱|Imad al-Dawla|934|949|0|891|949||布耶三兄弟之长，据法尔斯。|Eldest of the three Buyid brothers, master of Fars.
+鲁克恩·道莱|Rukn al-Dawla|935|976|0|898|976||据雷伊与伊朗中部。|Held Rayy and central Iran.
+穆仪兹·道莱|Mu'izz al-Dawla|945|967|0|915|967||945年进入巴格达，控制哈里发。|Entered Baghdad in 945 and controlled the caliph.
+阿杜德·道莱|Adud al-Dawla|949|983|0|936|983|阿杜德·道莱|布韦希盛世，统一诸支，在设拉子建水坝、在巴格达建医院。|The greatest Buyid: united the branches, built the Amir dam in Fars and a hospital in Baghdad.
+法赫尔·道莱|Fakhr al-Dawla|976|997|0|952|997||雷伊支系君主。|Ruler of the Rayy branch.
+巴哈·道莱|Baha al-Dawla|988|1012|0|970|1012||重新合并法尔斯与伊拉克。|Reunited Fars and Iraq.
+马利克·拉希姆|al-Malik al-Rahim|1048|1055|0||1059||塞尔柱人进入巴格达时被废。|Deposed when the Seljuks entered Baghdad.
+#ghaz
+马哈茂德|Mahmud of Ghazni|998|1030|0|971|1030|马哈茂德 (伽色尼)|最早称“苏丹”的君主之一，十多次远征印度，掠夺索姆纳特神庙；同时汇聚学者诗人。|Among the first to be styled sultan; raided India many times, including Somnath, and gathered poets and scholars.
+马斯欧德一世|Mas'ud I|1030|1040|0|998|1040||1040年在丹丹纳干败给塞尔柱人，失去伊朗。|Lost Iran to the Seljuks at Dandanaqan in 1040.
+#seljuk
+图赫里勒贝格|Tughril Beg|1037|1063|0|993|1063|图赫里勒·贝格|开国君主，1055年入巴格达获“苏丹”号。|Founder; entered Baghdad in 1055 and was recognised as sultan.
+阿尔普·阿尔斯兰|Alp Arslan|1063|1072|0|1029|1072|阿尔普·阿尔斯兰|1071年曼齐刻尔特大胜拜占庭，俘虏皇帝。|Won at Manzikert in 1071, capturing the Byzantine emperor.
+马立克沙一世|Malik-Shah I|1072|1092|0|1055|1092|马利克沙一世|帝国极盛，从地中海到中亚；修订哲拉利历。|The empire at its widest; the Jalali calendar was drawn up.
+马哈茂德一世|Mahmud I (Seljuk)|1092|1094|0|1088|1094||幼主，母后秃儿罕哈敦摄政。|A child under his mother Terken Khatun.
+贝尔克雅鲁克|Barkiyaruq|1094|1105|0|1080|1105||内战中分裂。|Ruled through civil war.
+穆罕默德一世·塔帕尔|Muhammad I Tapar|1105|1118|0|1082|1118||打击阿剌模忒势力。|Campaigned against the Nizari castles.
+桑贾尔|Ahmad Sanjar|1118|1157|0|1086|1157|艾哈迈德·桑贾尔|坐镇梅尔夫的东方大苏丹，1141年败于西辽，晚年被乌古斯人俘虏。|Great sultan of the east at Merv, beaten by the Qara Khitai in 1141 and later held captive by the Oghuz.
+图赫里勒三世|Tughril III|1176|1194|0||1194||伊拉克支系末代苏丹，被花剌子模军击败战死。|Last Seljuk sultan in Iran, killed fighting the Khwarazm Shah.
+#alamut
+哈桑·萨巴赫|Hasan-i Sabbah|1090|1124|0|1050|1124|哈桑·萨巴赫|夺取阿剌模忒堡，建立山城网络，生活严苛、博学。|Seized Alamut and built the network of castles; austere and learned.
+基亚·布祖尔格-乌米德|Kiya Buzurg-Ummid|1124|1138|0||1138||继续巩固山城。|Consolidated the castles.
+穆罕默德一世（阿剌模忒）|Muhammad ibn Buzurg-Ummid|1138|1162|0||1162||守成。|Held the line.
+哈桑二世|Hasan II|1162|1166|0|1126|1166||1164年宣布“复活”，废除外在律法。|Proclaimed the “Resurrection” in 1164, setting aside the outward law.
+穆罕默德二世（阿剌模忒）|Nur al-Din Muhammad II|1166|1210|0|1148|1210||延续其父教义。|Kept up his father’s teaching.
+哈桑三世|Jalal al-Din Hasan III|1210|1221|0|1187|1221||与逊尼派世界和解。|Made peace with the Sunni world.
+穆罕默德三世（阿剌模忒）|Ala al-Din Muhammad III|1221|1255|0|1211|1255||图西等学者曾在其城堡。|The scholar Tusi lived in his castles.
+忽尔沙|Rukn al-Din Khurshah|1255|1256|0||1257||向旭烈兀投降，次年被杀。|Surrendered to Hulagu and was killed the next year.
+#khwarazm
+阿即思|Atsiz|1127|1156|0|1098|1156||对塞尔柱和西辽周旋，奠定基础。|Manoeuvred between Seljuks and Qara Khitai.
+伊尔·阿尔斯兰|Il-Arslan|1156|1172|0||1172||向呼罗珊扩张。|Pushed into Khorasan.
+帖乞失|Tekish|1172|1200|0||1200||1194年灭伊朗的塞尔柱王朝。|Ended Seljuk rule in Iran in 1194.
+摩诃末沙|Muhammad II of Khwarazm|1200|1220|0|1169|1220|摩诃末二世|版图极大，因讹答剌事件招来成吉思汗，逃亡里海小岛病死。|Built a vast realm, brought Genghis Khan down on it and died fleeing on a Caspian island.
+札阑丁|Jalal al-Din|1220|1231|0|1199|1231|札阑丁|在印度河畔突围，辗转抗蒙十年，最后被杀。|Broke out across the Indus and fought the Mongols for ten years.
+#ilkhan
+旭烈兀|Hulagu Khan|1256|1265|0|1217|1265|旭烈兀|成吉思汗之孙。灭阿剌模忒与阿拔斯王朝（1258年屠巴格达）。|Grandson of Genghis; destroyed Alamut and the Abbasid caliphate, sacking Baghdad in 1258.
+阿八哈|Abaqa Khan|1265|1282|0|1234|1282|阿八哈|与金帐汗国、马穆鲁克作战。|Fought the Golden Horde and the Mamluks.
+帖古迭儿（艾哈迈德）|Ahmad Tegüder|1282|1284|0||1284|帖古迭儿|首位改宗伊斯兰的伊儿汗，被侄子推翻。|The first Muslim ilkhan, overthrown by his nephew.
+阿鲁浑|Arghun|1284|1291|0|1258|1291|阿鲁浑|向欧洲遣使求盟；马可·波罗护送的阔阔真公主本是嫁给他的。|Sought European allies; Marco Polo escorted a bride meant for him.
+乞合都|Gaykhatu|1291|1295|0||1295|乞合都|仿元朝发行纸钞“钞”，引发混乱。|Tried Chinese-style paper money (chao), with chaos as the result.
+拜都|Baydu|1295|1295|0||1295||在位数月即败亡。|Ruled only months.
+合赞|Ghazan|1295|1304|0|1271|1304|合赞|改宗伊斯兰，整顿税制与币制，命拉施特修史。|Became Muslim, reformed taxes and coinage and had Rashid al-Din write his history.
+完者都|Öljaitü|1304|1316|0|1280|1316|完者都|建苏丹尼耶城与大圆顶陵墓，改宗什叶派。|Built Soltaniyeh and its great dome; turned Shi‘i.
+不赛因|Abu Sa'id|1316|1335|0|1305|1335|不赛因|无嗣而死，伊儿汗国瓦解。|Died childless and the state broke apart.
+#timurid
+帖木儿|Timur|1370|1405|0|1336|1405|帖木儿|以撒马尔罕为都，横扫伊朗、印度、叙利亚、安纳托利亚；东征明朝途中病死。|Ruled from Samarkand, swept Iran, India, Syria and Anatolia and died setting out against Ming China.
+沙哈鲁|Shah Rukh|1405|1447|0|1377|1447|沙哈鲁|迁都赫拉特，与明朝使节往来，文治兴盛。|Moved to Herat, exchanged embassies with the Ming and fostered the arts.
+兀鲁伯|Ulugh Beg|1447|1449|0|1394|1449|兀鲁伯|天文学家君主，被亲子所杀。|The astronomer prince, killed by his own son.
+卜撒因|Abu Sa'id Mirza|1451|1469|0|1424|1469||与白羊王朝交战被俘处死。|Captured fighting the Aq Qoyunlu and executed.
+侯赛因·拜哈拉|Husayn Bayqara|1469|1506|0|1438|1506|忽辛·拜哈拉|赫拉特文艺黄金期，诗人贾米、纳瓦依和画家比赫扎德在其朝。|Herat’s golden age, with Jami, Nava’i and Behzad.
+#turkmen
+卡拉·尤素福|Qara Yusuf|1389|1420|0|1356|1420||黑羊王朝强主，击败帖木儿后裔，占大不里士。|Strong ruler of the Qara Qoyunlu who took Tabriz from Timur’s heirs.
+贾汗沙|Jahan Shah|1438|1467|0|1405|1467||黑羊盛期，建大不里士蓝色清真寺。|The Qara Qoyunlu at their height; built Tabriz’s Blue Mosque.
+乌尊·哈桑|Uzun Hasan|1453|1478|0|1423|1478|乌尊·哈桑|白羊王朝君主，灭黑羊，联威尼斯抗奥斯曼。|Aq Qoyunlu ruler who ended the Qara Qoyunlu and allied with Venice.
+雅库布|Ya'qub Beg|1478|1490|0|1464|1490||死后白羊内争，萨法维崛起。|After him infighting let the Safavids rise.
+#safavid
+伊斯玛仪一世|Ismail I|1501|1524|0|1487|1524|伊斯玛仪一世|14岁称王，定什叶派为国教；1514年查尔迪兰败于奥斯曼。也用突厥语写诗。|Crowned at 14, made Shi‘ism the state faith; lost to the Ottomans at Chaldiran in 1514. A poet in Turkic.
+太美斯普一世|Tahmasp I|1524|1576|0|1514|1576|太美斯普一世|在位52年，顶住奥斯曼与乌兹别克；赞助《列王纪》细密画巨制。|In 52 years held off Ottomans and Uzbeks and sponsored a great illustrated Shahnameh.
+伊斯玛仪二世|Ismail II|1576|1577|0|1537|1577||屠戮宗室，暴卒。|Slaughtered his relatives and died suddenly.
+穆罕默德·胡大班达|Mohammad Khodabanda|1578|1587|0|1532|1596||近乎失明，大权旁落。|Nearly blind and weak.
+阿巴斯一世（大帝）|Abbas I|1588|1629|0|1571|1629|阿巴斯一世|建新军，收复失地，迁都伊斯法罕，发展丝绸贸易；也残害自己的儿子。|Built a standing army, won back lost lands, made Isfahan his capital and grew the silk trade; also killed or blinded his sons.
+萨菲一世|Safi|1629|1642|0|1611|1642||多疑好杀；1639年《席林堡条约》划定与奥斯曼边界。|Ruthless; the 1639 Treaty of Zuhab fixed the Ottoman border.
+阿巴斯二世|Abbas II|1642|1666|0|1632|1666|阿巴斯二世|治理较有为，收复坎大哈。|A capable ruler who retook Kandahar.
+苏莱曼一世（萨菲二世）|Suleiman I of Persia|1666|1694|0|1648|1694||深居后宫，国势渐衰。|Kept to the harem as the state slackened.
+苏丹侯赛因|Sultan Husayn|1694|1722|0|1668|1726|苏丹侯赛因|1722年开城向阿富汗人投降，后被杀。|Surrendered Isfahan to the Afghans in 1722 and was later killed.
+太美斯普二世|Tahmasp II|1722|1732|0|1704|1740||流亡称王，依靠纳迪尔，后被其废黜。|Claimed the throne in exile, leaned on Nader and was deposed by him.
+阿巴斯三世|Abbas III|1732|1736|0|1732|1740||婴儿傀儡。|An infant figurehead.
+#hotaki
+马哈茂德·霍塔克|Mahmud Hotak|1722|1725|0|1697|1725||攻占伊斯法罕，后精神失常被推翻。|Took Isfahan, grew unstable and was overthrown.
+阿什拉夫·霍塔克|Ashraf Hotak|1725|1729|0||1730||1729年被纳迪尔击败。|Defeated by Nader in 1729.
+#afshar
+纳迪尔沙|Nader Shah|1736|1747|0|1688|1747|纳迪尔沙|名将出身的沙阿，远征印度、中亚、高加索，被部将刺杀。|Soldier-shah who campaigned to India, Central Asia and the Caucasus; murdered by his officers.
+阿迪尔沙|Adel Shah|1747|1748|0||1749||纳迪尔之侄，屠杀宗室。|Nader’s nephew, who massacred the family.
+易卜拉欣·阿夫沙尔|Ebrahim Afshar|1748|1748|0||1749||短暂争位。|A brief claimant.
+沙鲁赫沙|Shahrokh Shah|1748|1796|0|1734|1796||纳迪尔之孙，失明后在马什哈德做名义君主近半世纪（中间一度被废）。|Nader’s grandson, blinded, nominal ruler at Mashhad for nearly fifty years with a break.
+#zand
+卡里姆汗|Karim Khan Zand|1751|1779|0|1705|1779|卡里姆汗|赞德开创者，宽厚务实，建设设拉子。|The mild, practical founder who built up Shiraz.
+阿布·法特赫汗|Abol-Fath Khan|1779|1779|0|1755|1787||短暂继位。|A brief successor.
+阿里·穆拉德汗|Ali-Morad Khan|1782|1785|0||1785||内争中上位。|Rose through family strife.
+贾法尔汗|Jafar Khan|1785|1789|0||1789||遇害。|Murdered.
+洛特夫·阿里汗|Lotf Ali Khan|1789|1794|0|1769|1794|洛特夫·阿里·汗|勇敢善战的末主，被卡扎尔俘杀。|The gallant last Zand, captured and killed by the Qajars.
+#qajar1
+阿迦·穆罕默德汗|Agha Mohammad Khan|1789|1797|0|1742|1797|阿迦·穆罕默德汗·卡扎尔|幼时被阉割。以铁血手段统一全国，定都德黑兰，遇刺。|Castrated as a boy, reunited the country with great brutality, made Tehran capital and was murdered.
+法特赫-阿里沙|Fath-Ali Shah|1797|1834|0|1772|1834|法特赫-阿里沙|以长须和众多子女闻名；两败于俄国。|Known for his long beard and many children; lost two wars to Russia.
+穆罕默德沙|Mohammad Shah Qajar|1834|1848|0|1808|1848|穆罕默德沙 (卡扎尔王朝)|围攻赫拉特受英国阻挠。|Britain forced him to give up the siege of Herat.
+#qajar2
+纳赛尔丁沙|Naser al-Din Shah|1848|1896|0|1831|1896|纳赛尔丁沙|三次游历欧洲，爱好摄影；出让多项特许权，1896年遇刺。|Toured Europe three times and loved photography; sold concessions and was assassinated in 1896.
+#constit
+穆扎法尔丁沙|Mozaffar al-Din Shah|1896|1907|0|1853|1907|穆扎法尔丁沙|1906年签署宪法。|Signed the constitution in 1906.
+穆罕默德-阿里沙|Mohammad Ali Shah|1907|1909|0|1872|1925|穆罕默德-阿里沙|1908年炮轰议会，次年被立宪派推翻。|Shelled the parliament in 1908 and was deposed by constitutionalists.
+艾哈迈德沙|Ahmad Shah|1909|1925|0|1898|1930|艾哈迈德沙|11岁即位，权力有限，1925年被议会废黜。|Crowned at 11, weak, deposed by parliament in 1925.
+#reza
+礼萨沙·巴列维|Reza Shah|1925|1941|0|1878|1944|礼萨·汗|哥萨克旅军官出身，建立巴列维王朝；1941年被迫让位，客死南非。|A Cossack Brigade officer who founded the Pahlavi dynasty; forced to abdicate in 1941, died in South Africa.
+#mrp1
+穆罕默德-礼萨·巴列维|Mohammad Reza Shah|1941|1979|0|1919|1980|穆罕默德-礼萨·巴列维|末代沙阿。亲西方，推行现代化与专制统治；1979年1月离国，次年病逝开罗。|The last shah: pro-Western, modernising and autocratic. Left in January 1979 and died in Cairo the next year.

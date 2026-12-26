@@ -1,0 +1,41 @@
+# year|zh|en|cat|period|desc_zh|desc_en|wiki_zh
+-1100|《中埃兰王室铭文与契约》|Elamite royal inscriptions and contracts|君权与诏令|elam|苏萨出土的契约与王室铭文显示埃兰已有书面的财产、继承规范。|Contracts and royal texts from Susa show written rules on property and inheritance.|埃兰
+-539|居鲁士圆柱诏令|Cyrus Cylinder|君权与诏令|ach|宣布保护神庙、让流散者返乡的王室文告。|A royal proclamation on restoring temples and returning people.|居鲁士圆柱
+-519|大流士的行省与贡赋制|Satrapy and tribute system of Darius|土地与经济|ach|帝国划为约二十个行省，各定纳贡额，设监察官员。|About twenty provinces with fixed tribute and royal inspectors.|行省 (阿契美尼德帝国)
+-515|“国王之法”与度量统一|The King’s law and standard measures|司法与人权|ach|大流士铭文强调以法治国，统一度量衡与铸币（金币大流克）。|Darius’s inscriptions stress his law; weights and coinage (the gold daric) were standardised.|大流克
+250|沙普尔一世容许各宗教|Shapur I’s religious tolerance|宗教与社会改革|sas|给予摩尼及境内各教团传教活动空间。|Room for Mani and the empire’s religious communities.|沙普尔一世
+410|萨珊承认东方教会|Recognition of the Church of the East|宗教与社会改革|sas|叶兹德格德一世时召开塞琉西亚会议，基督教团获得合法组织。|Under Yazdegerd I a synod at Seleucia gave Christians a recognised organisation.|东方教会
+531|库思老一世税制改革|Tax reform of Khosrow I|土地与经济|sas|按土地丈量与作物定额征收地税，另收人头税，国库更稳定。|Land tax assessed by survey and crop plus a poll tax steadied the treasury.|库思老一世
+620|《千条律书》|Book of a Thousand Judgements|司法与人权|sas|萨珊法律判例汇编，涉及婚姻、继承、财产与奴隶。|A compilation of Sasanian case law on marriage, inheritance, property and slavery.|萨珊王朝
+697|行政文书改用阿拉伯语|Arabic becomes the language of records|教育与语言|rashidun|伊拉克与伊朗的税务账册由中古波斯语改为阿拉伯语。|Tax registers in Iraq and Iran moved from Middle Persian to Arabic.|阿卜杜勒-马利克·本·马尔万
+720|改宗者税负争议与改革|Tax rights of converts|宗教与社会改革|rashidun|欧麦尔二世等试图免除新穆斯林的人头税，但执行反复。|Umar II tried to free converts from the poll tax, with uneven results.|欧麦尔二世
+900|萨曼宫廷推行波斯语|Persian as a court language|教育与语言|samanid|组织翻译《塔巴里史》与经注为波斯语，新波斯语成为文化语言。|History and Quran commentary were put into Persian, which became a language of culture.|萨曼王朝
+1079|哲拉利历颁行|The Jalali calendar|教育与语言|seljuk|以春分为岁首的精确阳历。|A precise solar year starting at the spring equinox.|伊朗历
+1086|《治国策》|Book of Government (Siyasatnama)|君权与诏令|seljuk|尼扎姆·穆尔克论述君主、官吏、情报与公正。|Nizam al-Mulk on kings, officials, spies and justice.|治国策
+1091|尼扎米亚学院与伊克塔|Nizamiyya colleges and the iqta|教育与语言|seljuk|官办学院培养学者官员；军人以土地税收权（伊克塔）代替薪饷。|State colleges trained scholar-officials; soldiers were paid by rights to land revenue.|尼扎米亚学院
+1303|合赞汗改革敕令|Ghazan’s reform decrees|土地与经济|ilkhan|固定税额、统一度量与币制、整顿驿站。|Fixed tax rates, uniform measures and coinage and an orderly post.|合赞
+1501|定十二伊玛目什叶派为国教|Twelver Shi‘ism made state faith|宗教与社会改革|safavid|改变了伊朗的宗教版图。|It reshaped Iran’s religious map.|十二伊玛目派
+1605|王室丝绸专营与移民|Silk monopoly and resettlement|土地与经济|safavid|阿巴斯一世把亚美尼亚商人迁到伊斯法罕新焦勒法区，经营丝绸出口。|Abbas I moved Armenian merchants to New Julfa to run the silk trade.|新焦勒法
+1736|纳迪尔的宗教调和方案|Nader’s religious compromise|宗教与社会改革|afshar|尝试把什叶派作为逊尼第五法学派，未获奥斯曼接受。|An attempt to make Shi‘ism a fifth Sunni school, rejected by the Ottomans.|贾法里学派
+1828|领事裁判权（卡皮土拉）|Capitulations|司法与人权|qajar1|依《土库曼恰伊条约》，俄人在伊朗不受本国法庭管辖，后来扩及他国。|Under Turkmenchay Russians escaped Iranian courts, later extended to others.|治外法权
+1851|开办达尔·弗农学院|Founding of Dar al-Fonun|教育与语言|qajar2|现代军事、工程与医学教育开始。|Modern military, engineering and medical teaching began.|达尔·弗农
+1906|《基本法》与立宪|Fundamental Law of 1906|宪政与选举|constit|设立议会（马吉利斯），限制君权。|Created the Majlis and limited the crown.|伊朗立宪革命
+1907|《补充基本法》|Supplementary Fundamental Law|宪政与选举|constit|规定公民权利、三权分立，也设高级教士审查法律的条款。|Rights and separation of powers, plus clerical review of laws.|1906年波斯宪法
+1911|《公共教育法》|Public education law|教育与语言|constit|确立初等教育为国家责任。|Made primary schooling a state duty.|伊朗教育
+1925|义务兵役法|Conscription law|司法与人权|constit|建立统一国民军。|Built a unified national army.|徵兵制
+1927|司法改革与世俗法院|Secular courts|司法与人权|reza|按欧洲模式改组法院，颁布民法典，废除治外法权（1928）。|Courts rebuilt on European lines, a civil code, capitulations ended in 1928.|阿里·阿克巴尔·达瓦尔
+1928|统一着装法|Dress law|宗教与社会改革|reza|强制男子穿西式服装、戴“巴列维帽”。|Men were required to wear Western dress and the Pahlavi cap.|礼萨·汗
+1936|禁面纱令|Unveiling decree|宗教与社会改革|reza|强制妇女摘下面纱。|Forced women to unveil.|卡什夫·希贾布
+1951|石油国有化法|Oil Nationalisation Law|土地与经济|mrp1|收回英伊石油公司的资产与经营。|Took over the Anglo-Iranian Oil Company.|石油国有化
+1963|白色革命与妇女选举权|White Revolution and women’s suffrage|宪政与选举|mrp2|土地改革、森林国有、扫盲队、妇女投票权。|Land reform, nationalised forests, a literacy corps and votes for women.|白色革命
+1967|《家庭保护法》|Family Protection Law|司法与人权|mrp2|限制多妻与单方面休妻，1975年修订进一步扩大妇女权利。|Curbed polygamy and one-sided divorce; widened in 1975.|家庭保护法
+1975|一党制“复兴党”|One-party Rastakhiz state|宪政与选举|mrp2|国王取消多党制。|The shah abolished parties in favour of one.|复兴党 (伊朗)
+1979|《伊斯兰共和国宪法》|Constitution of the Islamic Republic|宪政与选举|khomeini|确立最高领袖、总统、议会与监护委员会。|Set up the Supreme Leader, president, parliament and Guardian Council.|伊朗伊斯兰共和国宪法
+1980|“文化革命”与大学关闭|Cultural Revolution|教育与语言|khomeini|大学关闭约三年，清洗师生、改编教材。|Universities closed for about three years, with purges and new textbooks.|伊朗文化革命
+1983|强制头巾法|Compulsory hijab law|宗教与社会改革|khomeini|妇女在公共场所不戴头巾可受鞭刑等处罚。|Women without head covering in public became liable to flogging and other penalties.|伊朗的头巾
+1983|《伊斯兰刑法》|Islamic Penal Code|司法与人权|khomeini|引入固定刑与同态复仇，后经多次修订（2013年大修）。|Fixed and retaliatory punishments, revised several times, notably 2013.|伊朗法律
+1988|确定国家利益委员会|Expediency Council|宪政与选举|khomeini|在议会与监护委员会僵持时作裁决。|Settles disputes between parliament and Guardian Council.|确定国家利益委员会
+1989|修宪|Constitutional amendments|宪政与选举|khamenei|取消首相职位，扩大最高领袖权力，不再要求其为最高宗教权威。|Abolished the premiership, widened the leader’s powers and dropped the top clerical rank requirement.|伊朗伊斯兰共和国宪法
+2016|《公民权利宪章》|Charter of Citizens’ Rights|司法与人权|khamenei|鲁哈尼政府发布，约束力有限。|Issued by Rouhani’s government, with limited force.|哈桑·鲁哈尼
+2020|《反制裁战略行动法》|Strategic Action Law on sanctions|联邦与边疆|khamenei|议会要求提高铀浓缩度、限制核查。|Parliament ordered higher enrichment and limited inspections.|伊朗核问题
+2024|《贞洁与头巾法》|Chastity and Hijab Law|宗教与社会改革|khamenei|大幅加重处罚，引发争议，实施被暂缓。|Much harsher penalties; controversial, and enforcement was put on hold.|伊朗的头巾
